@@ -3,7 +3,6 @@ import type { FormEvent } from 'react';
 import { Eye, EyeOff } from 'lucide-react';
 import { Navigate, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
-import { API_MODE } from '../lib/config';
 
 export default function LoginPage() {
   const { isAuthenticated, login } = useAuth();
